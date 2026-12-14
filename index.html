@@ -3,273 +3,265 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>POKR Znojmo — Pivnice, Pizza, Burgery, Hry &amp; Catering</title>
-  <meta name="description" content="Pivnice Pizza POKR ve Znojmě v novém kabátě. Hvězda sládků na čepu, pizza, burgery, řízky, fokáče, kulečník, šipky, fotbálek a catering pro soukromé akce.">
+  <title>POKR Znojmo — Pivnice &amp; Pizza | Hvězda sládků, pizza, hry &amp; catering</title>
+  <meta name="description" content="Pivnice Pizza POKR ve Znojmě v novém kabátě. Obhájená Hvězda sládků pro rok 2027, 19 druhů pizz, maso na prkně s domácí focacciou, Kozlí kvíz každé pondělí a catering.">
   <link rel="icon" type="image/png" href="assets/logo-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Navigace -->
-  <header class="topbar">
+  <!-- Tmavá skleněná hlavička -->
+  <header class="topbar" id="topbar">
     <div class="wrap topbar-inner">
       <a href="#top" class="logo-link" aria-label="POKR Pivnice-Pizza">
         <img src="assets/logo-white.png" alt="POKR Pivnice-Pizza">
       </a>
 
       <nav class="nav" aria-label="Hlavní navigace">
-        <a href="#prostory">Prostory &amp; Hry</a>
-        <a href="#tabule">Menu Tabule</a>
+        <a href="#tabule">Jídelní lístek</a>
         <a href="#catering">Catering &amp; Akce</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
 
       <div class="topbar-right">
-        <a href="tel:+420608822342" class="phone-tag">+420 608 822 342</a>
-        <a href="#catering" class="cta-btn cta-ember">Poptat akci</a>
-        <button class="nav-btn" id="navBtn" aria-label="Otevřít navigaci" aria-expanded="false">MENU</button>
+        <div class="header-icons" aria-label="Rychlý kontakt a sociální sítě">
+          <a href="tel:+420725732322" class="icon-btn" title="Zavolat: +420 725 732 322" aria-label="Zavolat +420 725 732 322">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/pivnicepokrznojmo" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Facebook Pivnice POKR" aria-label="Facebook Pivnice POKR">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12c-.29-.04-1.3-.12-2.48-.12-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/pivnice_pizza_pokr/" target="_blank" rel="noopener noreferrer" class="icon-btn" title="Instagram Pivnice Pizza POKR" aria-label="Instagram Pivnice Pizza POKR">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </div>
+        <a href="#catering" class="btn btn-crimson">Poptat akci</a>
+        <button class="nav-btn" id="navBtn" aria-label="Otevřít navigaci" aria-expanded="false">Menu</button>
       </div>
     </div>
+
     <div class="drawer" id="drawer" hidden>
-      <a href="#prostory">Prostory &amp; Hry</a>
-      <a href="#tabule">Menu Tabule</a>
+      <a href="#tabule">Jídelní lístek</a>
       <a href="#catering">Catering &amp; Akce</a>
       <a href="#kontakt">Kontakt &amp; Mapa</a>
-      <a href="tel:+420608822342" class="cta-btn cta-ember">Zavolat: +420 608 822 342</a>
+      <div class="drawer-socials">
+        <a href="tel:+420725732322" class="icon-btn" aria-label="Zavolat">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/pivnicepokrznojmo" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Facebook">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12c-.29-.04-1.3-.12-2.48-.12-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/pivnice_pizza_pokr/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+      <a href="#catering" class="btn btn-crimson">Poptat akci</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Bold Poster Hero -->
+    <!-- Full-bleed večerní Hero s animovaným pozadím -->
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-left">
-          <div class="status-line">
-            <span class="star-chip">★ HVĚZDA SLÁDKŮ</span>
-            <span class="mono-chip">ZNOJMO // NOVĚ ZREKONSTRUOVÁNO</span>
-          </div>
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('assets/hero-beer.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('assets/interior-renovated.jpg');"></div>
+        <div class="hero-slide hero-slide-mono" style="background-image: url('assets/bar-bw.jpg');"></div>
+        <div class="hero-overlay"></div>
+      </div>
 
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <div class="hero-accent-line" aria-hidden="true"></div>
           <h1>
-            PIVNICE.<br>
-            PIZZA.<br>
-            <span class="accent">NOVÝ POKR.</span>
+            Pivnice. Pizza.<br>
+            <span>Nový POKR.</span>
           </h1>
 
-          <p class="hero-copy">
+          <p class="hero-lead">
             Nově zrekonstruovaný podnik Pod Soudním vrchem. Na čepu pivo oceněné
-            <strong>Hvězdou sládků</strong>, z kuchyně jedou křupavé pizzy, poctivé burgery,
-            zlatavé řízky a teplé fokáče. K tomu kulečník, šipky, fotbálek a catering pro vaše akce.
+            <strong>Hvězdou sládků</strong>, z kuchyně jedou křupavé pizzy, poctivé řízečky,
+            žebra, koleno s domácí focacciou i saláty. K tomu kulečník, šipky, fotbálek a catering.
           </p>
 
-          <div class="hero-btns">
-            <a href="#tabule" class="cta-btn cta-ember cta-big">Otevřít menu tabuli →</a>
-            <a href="#catering" class="cta-btn cta-ghost cta-big">Naplánovat akci / catering</a>
-          </div>
-
-          <div class="hero-stats">
-            <div>
-              <strong>HVĚZDA SLÁDKŮ</strong>
-              <span>Špičková kvalita čepovaného piva</span>
-            </div>
-            <div>
-              <strong>3 HERNÍ ZÓNY</strong>
-              <span>Kulečník • Šipky • Fotbálek</span>
-            </div>
-            <div>
-              <strong>DENNĚ OD 15:00</strong>
-              <span>Pá–So otevřeno až do 03:00</span>
-            </div>
+          <div class="hero-actions">
+            <a href="#tabule" class="btn btn-crimson btn-lg">Otevřít jídelní lístek →</a>
+            <a href="#catering" class="btn btn-glass btn-lg">Naplánovat akci / catering</a>
           </div>
         </div>
 
-        <div class="hero-right">
-          <div class="poster-card poster-main">
-            <img src="assets/hero-beer.jpg" alt="Zlaté pivo s krémovou pěnou v Pivnici POKR">
-            <div class="poster-label">01 // HVĚZDA SLÁDKŮ NA ČEPU</div>
+        <div class="hero-stats-glass">
+          <div class="stat-col">
+            <strong>Hvězda sládků</strong>
+            <span>Obhájeno i pro rok 2027</span>
           </div>
-          <div class="poster-subgrid">
-            <div class="poster-card">
-              <img src="assets/interior-renovated.jpg" alt="Zrekonstruovaný interiér POKR Znojmo">
-              <div class="poster-label">02 // NOVÝ INTERIÉR</div>
-            </div>
-            <div class="poster-card poster-mono">
-              <img src="assets/bar-bw.jpg" alt="Výčep a atmosféra Pivnice POKR">
-              <div class="poster-label">03 // ZNOJEMSKÁ KLASIKA</div>
-            </div>
+          <div class="stat-col">
+            <strong>3 herní zóny</strong>
+            <span>Kulečník • Šipky • Fotbálek</span>
+          </div>
+          <div class="stat-col">
+            <strong>Po–Ne 15:00 – 00:00</strong>
+            <span>Kuchyně denně 16:00 – 21:00</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Marquee Ticker -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>★ HVĚZDA SLÁDKŮ</span>
-        <span>•</span>
-        <span>NOVĚ ZREKONSTRUOVANÉ PROSTORY</span>
-        <span>•</span>
-        <span>PIZZA &amp; FOKÁČE</span>
-        <span>•</span>
-        <span>BURGERY &amp; ŘÍZKY</span>
-        <span>•</span>
-        <span>KULEČNÍK • ŠIPKY • FOTBÁLEK</span>
-        <span>•</span>
-        <span>CATERING &amp; SOUKROMÉ AKCE</span>
-        <span>•</span>
-        <span>POD SOUDNÍM VRCHEM, ZNOJMO</span>
-        <span>•</span>
-        <span>★ HVĚZDA SLÁDKŮ</span>
-        <span>•</span>
-        <span>NOVĚ ZREKONSTRUOVANÉ PROSTORY</span>
-        <span>•</span>
-        <span>PIZZA &amp; FOKÁČE</span>
-        <span>•</span>
-        <span>BURGERY &amp; ŘÍZKY</span>
-        <span>•</span>
-        <span>KULEČNÍK • ŠIPKY • FOTBÁLEK</span>
-        <span>•</span>
-        <span>CATERING &amp; SOUKROMÉ AKCE</span>
-        <span>•</span>
-        <span>POD SOUDNÍM VRCHEM, ZNOJMO</span>
-        <span>•</span>
-      </div>
-    </div>
-
-    <!-- Světlý kontrastní blok: Prostory, rekonstrukce & hry -->
-    <section class="section-light" id="prostory">
+    <!-- Sekce 01: Nový rozměr podniku (tmavý moderní spotlight layout) -->
+    <section class="section section-deep" id="prostory">
       <div class="wrap">
-        <div class="section-top">
+        <div class="section-head">
           <div>
-            <span class="eyebrow">01 // NOVÝ ROZMĚR PODNIKU</span>
-            <h2>ZREKONSTRUOVANÝ PROSTOR,<br>KDE TO ŽIJE DO NOCI.</h2>
+            <span class="kicker">01 — Nový rozměr podniku</span>
+            <h2>Zrekonstruovaný prostor,<br>kde to žije do noci.</h2>
           </div>
-          <p class="section-note">
-            Spojili jsme poctivou českou pivnici s moderním klubovým zázemím.
-            Čistý interiér po rekonstrukci, perfektní pivo, plné talíře a zábava pro celou partu.
+          <p class="section-desc">
+            Spojili jsme poctivou českou pivnici s moderním večerním zázemím. Čistý interiér po rekonstrukci,
+            perfektní pivo, plné talíře a zábava pro celou partu.
           </p>
         </div>
 
-        <div class="club-grid">
-          <article class="club-card club-wide">
-            <img src="assets/interior-renovated.jpg" alt="Moderně zrekonstruovaný interiér pivnice">
-            <div class="club-card-body">
-              <span class="card-num">A // INTERIÉR PO REKONSTRUKCI</span>
+        <div class="spotlight-grid">
+          <article class="spot-card spot-hero">
+            <img src="assets/interior-renovated.jpg" alt="Moderně zrekonstruovaný interiér Pivnice Pizza POKR">
+            <div class="spot-gradient"></div>
+            <div class="spot-body">
+              <span class="spot-tag">A • Interiér po rekonstrukci</span>
               <h3>Nový kabát, větší komfort pro oslavy i běžné pivo</h3>
               <p>Moderní sezení, dřevo, teplé světlo a dostatek prostoru pro menší stoly i velké soukromé akce.</p>
             </div>
           </article>
 
-          <article class="club-card">
-            <img src="assets/food-pizza-focaccia.jpg" alt="Pizza a domácí fokáč">
-            <div class="club-card-body">
-              <span class="card-num">B // PEC &amp; PEČIVO</span>
-              <h3>Křupavá pizza &amp; horké fokáče</h3>
-              <p>Čerstvě vytažené z pece — od klasiky po náš pikantní POKR speciál a česnekový fokáč.</p>
+          <article class="spot-card spot-gold-top">
+            <div class="spot-photo">
+              <img src="assets/hero-beer.jpg" alt="Pivo oceněné Hvězdou sládků pro rok 2027">
+            </div>
+            <div class="spot-body">
+              <span class="spot-tag spot-tag-gold">B • Hvězda sládků 2027</span>
+              <h3>Obhájená Hvězda sládků pro rok 2027</h3>
+              <p>Po úspěších v letech 2023, 2024 a 2026 jsme znovu obhájili prestižní ocenění za špičkovou péči o čepované pivo. Čisté trubky, ideální teplota a poctivá hladinka každý den.</p>
             </div>
           </article>
 
-          <article class="club-card">
-            <img src="assets/food-burger-schnitzel.jpg" alt="Burger a smažený řízek">
-            <div class="club-card-body">
-              <span class="card-num">C // POCTIVÁ KUCHYNĚ</span>
-              <h3>Burgery, řízky &amp; maso na prkně</h3>
-              <p>Šťavnaté hovězí burgery, zlatavé řízky i pečená žebra a kolena, co skvěle sednou k pivu.</p>
+          <article class="spot-card spot-red-top">
+            <div class="spot-photo">
+              <img src="assets/bar-bw.jpg" alt="Atmosféra pondělního Kozlího kvízu v Pivnici POKR">
             </div>
-          </article>
-
-          <article class="club-card club-games">
-            <div class="games-inner">
-              <span class="card-num">D // HERNÍ ARÉNA</span>
-              <h3>KULEČNÍK. ŠIPKY. FOTBÁLEK.</h3>
-              <p>Rozjeďte přátelský turnaj u stolu s kulečníkem, poměřte mušku na šipkách nebo to roztočte u stolního fotbálku. K tomu pravidelné hospodské kvízy a venkovní zahrádka.</p>
-              <div class="game-pills">
-                <span>🎱 Kulečník</span>
-                <span>🎯 Šipky</span>
-                <span>⚽ Fotbálek</span>
-                <span>🧠 Kvízové večery</span>
-                <span>🌿 Venkovní zahrádka</span>
-              </div>
+            <div class="spot-body">
+              <span class="spot-tag spot-tag-red">C • Každé pondělí v 19:00</span>
+              <h3>Kozlí kvíz každé pondělí od 19:00</h3>
+              <p>Složte tým, prověřte znalosti u skvěle načepovaného piva a zahrajte si o ceny i prestiž v naší pravidelné pondělní tradici.</p>
             </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- Tmavá interaktivní Menu Tabule -->
-    <section class="section-dark" id="tabule">
-      <div class="wrap">
-        <div class="board-header">
-          <div>
-            <span class="eyebrow eyebrow-gold">02 // NA ČEPU &amp; Z KUCHYNĚ</span>
-            <h2>MENU TABULE POKR</h2>
+        <!-- Herní aréna pruh -->
+        <div class="arena-bar">
+          <img src="assets/logo-mark.png" alt="" class="arena-mark" aria-hidden="true">
+          <div class="arena-copy">
+            <span class="spot-tag spot-tag-gold">D • Herní aréna</span>
+            <h3>Kulečník. Šipky. Fotbálek.</h3>
+            <p>Rozjeďte přátelský turnaj u stolu s kulečníkem, poměřte mušku na šipkách nebo to roztočte u stolního fotbálku. K tomu letní venkovní zahrádka s pískovištěm.</p>
           </div>
-          <div class="board-controls">
-            <input type="search" id="menuSearch" placeholder="Hledat (např. burger, řízek, fokáč, pizza...)" aria-label="Hledat v menu">
-          </div>
-        </div>
-
-        <div class="board-tabs" role="tablist" aria-label="Kategorie na tabuli">
-          <button class="btab active" data-cat="all">Vše</button>
-          <button class="btab" data-cat="pivo">Na čepu ★</button>
-          <button class="btab" data-cat="pizza">Pizzy</button>
-          <button class="btab" data-cat="burgery">Burgery</button>
-          <button class="btab" data-cat="rizky">Řízky &amp; Maso</button>
-          <button class="btab" data-cat="fokace">Fokáče &amp; Chuťovky</button>
-        </div>
-
-        <div class="board-list" id="boardList"></div>
-
-        <div class="board-footer">
-          <span>* Ukázka stálé nabídky — aktuální ceny a speciály na pípě přímo v podniku.</span>
-          <div class="board-delivery">
-            <a href="https://wolt.com" target="_blank" rel="noopener noreferrer">Objednat přes Wolt ↗</a>
-            <a href="https://www.foodora.cz" target="_blank" rel="noopener noreferrer">Objednat přes Foodora ↗</a>
+          <div class="arena-pills">
+            <span>🎱 Kulečník</span>
+            <span>🎯 Šipky</span>
+            <span>⚽ Fotbálek</span>
+            <span>🧠 Kozlí kvíz (Po 19:00)</span>
+            <span>🌿 Venkovní zahrádka</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Světlý blok: Interaktivní Konfigurátor Catering & Akce -->
-    <section class="section-light" id="catering">
+    <!-- Sekce 02: Tmavý skleněný jídelní a nápojový lístek -->
+    <section class="section section-taproom" id="tabule">
       <div class="wrap">
-        <div class="section-top">
+        <div class="section-head">
           <div>
-            <span class="eyebrow">03 // CATERING &amp; SOUKROMÉ AKCE</span>
-            <h2>AKCE V NAŠICH PROSTORÁCH<br>NEBO CATERING K VÁM.</h2>
+            <span class="kicker kicker-gold">02 — Jídelní &amp; nápojový lístek</span>
+            <h2>Menu tabule POKR</h2>
           </div>
-          <p class="section-note">
+          <div class="hours-glass">
+            <span><strong>Pivnice:</strong> Po–Ne 15:00 – 00:00</span>
+            <span><strong>Kuchyně:</strong> Po–Ne 16:00 – 21:00</span>
+          </div>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Kategorie jídelního a nápojového lístku">
+          <button class="mtab active" data-cat="pivo">Pivo &amp; Nealko ★</button>
+          <button class="mtab" data-cat="pizza">Pizza (19)</button>
+          <button class="mtab" data-cat="maso-salaty">Maso na prkně &amp; Saláty</button>
+          <button class="mtab" data-cat="chutovky">Chuťovky &amp; Pochutiny</button>
+          <button class="mtab" data-cat="bar">Destiláty, Víno &amp; Míchané</button>
+        </div>
+
+        <div class="menu-panel" id="boardContainer"></div>
+
+        <div class="menu-foot">
+          <span>Seznam alergenů k vyžádání u obsluhy. Speciální nabídka – info u obsluhy.</span>
+          <a href="https://www.foodora.cz/restaurant/zy17/pivnice-pizza-pokr-zy17" target="_blank" rel="noopener noreferrer" class="foodora-btn">
+            <span class="foodora-logo" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="7.5" cy="6.5" r="2.6"/>
+                <circle cx="16.5" cy="6.5" r="2.6"/>
+                <path d="M12 6.5c-4.4 0-7.8 3.2-7.8 7.4 0 3.7 3.1 6.6 7.8 6.6s7.8-2.9 7.8-6.6c0-4.2-3.4-7.4-7.8-7.4zm-2.9 6.7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5.8 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-2.9 4.2c-1.4 0-2.5-.8-2.8-1.9h5.6c-.3 1.1-1.4 1.9-2.8 1.9z"/>
+              </svg>
+            </span>
+            <span>Objednat přes <strong>foodora</strong> ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekce 03: Catering & Soukromé akce -->
+    <section class="section section-deep" id="catering">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">03 — Catering &amp; soukromé akce</span>
+            <h2>Akce v našich prostorách<br>nebo catering až k vám.</h2>
+          </div>
+          <p class="section-desc">
             Narozeniny, firemní večírky, rozlučky i rodinná setkání. Naklikejte si představu a my připravíme nabídku na míru.
           </p>
         </div>
 
-        <div class="config-layout">
-          <div class="config-photo">
+        <div class="catering-grid">
+          <div class="catering-visual">
             <img src="assets/catering-games.jpg" alt="Cateringové prkno s žebry, řízky, pizzou a fokáči">
-            <div class="config-badge">
+            <div class="catering-caption">
               <img src="assets/logo-mark.png" alt="" aria-hidden="true">
               <div>
-                <strong>Kompletní servis</strong>
-                <span>Jídlo • Výčep • Kulečník • Šipky • Fotbálek</span>
+                <strong>Kompletní servis na klíč</strong>
+                <span>Jídlo • Výčep s Hvězdou sládků • Kulečník • Šipky • Fotbálek</span>
               </div>
             </div>
           </div>
 
-          <div class="config-box">
+          <div class="catering-panel">
             <div class="step-block">
               <span class="step-label">1. Kde bude akce probíhat?</span>
-              <div class="toggle-group" id="venueGroup">
-                <button type="button" class="toggle-btn active" data-val="V prostorách Pivnice POKR">V prostorách POKR (včetně her)</button>
-                <button type="button" class="toggle-btn" data-val="Catering na vlastní adresu">Catering s dovozem k vám</button>
+              <div class="choice-grid" id="venueGroup">
+                <button type="button" class="choice-btn active" data-val="V prostorách Pivnice POKR">V prostorách POKR (včetně her)</button>
+                <button type="button" class="choice-btn" data-val="Catering na vlastní adresu">Catering s dovozem k vám</button>
               </div>
             </div>
 
             <div class="step-block">
               <span class="step-label">2. Co chcete na stůl? (vyberte více)</span>
-              <div class="station-grid" id="stationGrid">
+              <div class="choice-grid" id="stationGrid">
                 <button type="button" class="station-btn active" data-station="Řízkové mísy & pečená žebra">Řízky &amp; žebra</button>
-                <button type="button" class="station-btn active" data-station="Čerstvé pizzy & teplé fokáče">Pizzy &amp; fokáče</button>
+                <button type="button" class="station-btn active" data-station="Čerstvé pizzy & domácí focaccia">Pizzy &amp; focaccia</button>
                 <button type="button" class="station-btn" data-station="Mini burgery & hranolky">Burgery</button>
                 <button type="button" class="station-btn" data-station="Čepované pivo (Hvězda sládků) & bar">Výčep &amp; bar</button>
               </div>
@@ -277,16 +269,16 @@
 
             <div class="step-block">
               <span class="step-label">3. Počet hostů &amp; kontakt</span>
-              <form id="clubForm" class="club-form">
-                <div class="club-form-row">
+              <form id="clubForm" class="catering-form">
+                <div class="form-row">
                   <input type="number" name="guests" min="6" max="120" value="30" required aria-label="Počet osob">
                   <input type="text" name="name" placeholder="Vaše jméno" required>
                 </div>
-                <div class="club-form-row">
+                <div class="form-row">
                   <input type="text" name="contact" placeholder="Telefon nebo e-mail" required>
                   <input type="text" name="date" placeholder="Předběžný termín">
                 </div>
-                <button type="submit" class="cta-btn cta-ember cta-full">Sestavit nezávaznou poptávku</button>
+                <button type="submit" class="btn btn-crimson btn-full">Sestavit nezávaznou poptávku</button>
               </form>
               <div class="config-result" id="configResult" hidden></div>
             </div>
@@ -295,68 +287,72 @@
       </div>
     </section>
 
-    <!-- Kontakt -->
-    <section class="section-dark section-contact" id="kontakt">
+    <!-- Sekce 04: Kontakt & Mapa -->
+    <section class="section section-taproom" id="kontakt">
       <div class="wrap contact-grid">
-        <div class="contact-info">
-          <span class="eyebrow eyebrow-gold">04 // KONTAKT &amp; KUDY K NÁM</span>
-          <h2>STAVTE SE DO POKRU.</h2>
-          <p class="big-addr">Pod Soudním vrchem 2567/3<br>669 02 Znojmo</p>
+        <div class="contact-card">
+          <span class="kicker kicker-gold">04 — Kontakt &amp; kudy k nám</span>
+          <h2>Stavte se do POKRu.</h2>
+          <p class="contact-addr">Pod Soudním vrchem 2567/3, 669 02 Znojmo</p>
 
-          <div class="info-table">
+          <div class="info-rows">
             <div>
-              <span>PO – ČT &amp; NE</span>
-              <strong>15:00 – 01:00</strong>
+              <span>Pivnice (Po–Ne)</span>
+              <strong>15:00 – 00:00</strong>
             </div>
             <div>
-              <span>PÁ – SO</span>
-              <strong>15:00 – 03:00</strong>
+              <span>Kuchyně (Po–Ne)</span>
+              <strong>16:00 – 21:00</strong>
             </div>
             <div>
-              <span>TELEFON</span>
-              <strong><a href="tel:+420608822342">+420 608 822 342</a> / <a href="tel:+420774487441">774 487 441</a></strong>
+              <span>Telefon</span>
+              <strong><a href="tel:+420725732322">+420 725 732 322</a></strong>
             </div>
             <div>
-              <span>E-MAIL</span>
+              <span>E-mail</span>
               <strong><a href="mailto:info@pivnicepizzapokr.cz">info@pivnicepizzapokr.cz</a></strong>
             </div>
             <div>
-              <span>FACEBOOK</span>
-              <strong><a href="https://www.facebook.com/pivnicepokrznojmo" target="_blank" rel="noopener noreferrer">@pivnicepokrznojmo ↗</a></strong>
+              <span>Sociální sítě</span>
+              <strong>
+                <a href="https://www.facebook.com/pivnicepokrznojmo" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                &nbsp;•&nbsp;
+                <a href="https://www.instagram.com/pivnice_pizza_pokr/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              </strong>
             </div>
           </div>
 
-          <div class="badges-row">
+          <div class="amenity-chips">
             <span>Platba kartou</span>
-            <span>Wi-Fi</span>
+            <span>Wi-Fi zdarma</span>
             <span>Zahrádka &amp; pískoviště</span>
             <span>Bezbariérový vstup</span>
             <span>Psi vítáni</span>
           </div>
         </div>
 
-        <div class="map-frame">
+        <div class="map-card">
           <iframe
             title="Mapa – Pivnice Pizza POKR Znojmo"
             src="https://www.openstreetmap.org/export/embed.html?bbox=16.0385%2C48.8548%2C16.0545%2C48.8628&amp;layer=mapnik&amp;marker=48.8588%2C16.0465"
             loading="lazy">
           </iframe>
-          <a href="https://mapy.cz/zakladni?q=Pod%20Soudn%C3%ADm%20vrchem%202567%2F3%2C%20Znojmo" target="_blank" rel="noopener noreferrer" class="map-footer-link">
-            OTEVŘÍT V MAPY.CZ →
+          <a href="https://mapy.cz/zakladni?q=Pod%20Soudn%C3%ADm%20vrchem%202567%2F3%2C%20Znojmo" target="_blank" rel="noopener noreferrer" class="map-cta">
+            Otevřít navigaci v Mapy.cz →
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-row">
-      <div class="footer-left">
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
         <img src="assets/logo-white.png" alt="POKR Pivnice-Pizza">
         <span>Pivnice Pizza POKR • Znojmo</span>
       </div>
-      <div class="footer-right">
-        <span>Návrh verze 3 — Industrial Taproom &amp; Club</span>
+      <div class="footer-meta">
+        <span>Verze 3 — Tmavá minimalistická (Večerní Výčep)</span>
         <span>© <span id="year"></span></span>
       </div>
     </div>
@@ -364,8 +360,8 @@
 
   <!-- Mobilní spodní lišta -->
   <div class="mobile-bar">
-    <a href="tel:+420608822342">Zavolat</a>
-    <a href="#tabule">Menu</a>
+    <a href="tel:+420725732322">Zavolat</a>
+    <a href="#tabule">Jídelák</a>
     <a href="#catering" class="mobile-bar-accent">Akce / Catering</a>
   </div>
 

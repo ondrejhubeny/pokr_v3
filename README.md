@@ -1,6 +1,6 @@
-# Pivnice Pizza POKR — Verze 3 (Industrial Taproom & Pizza Club)
+# Pivnice Pizza POKR — Verze 3 (Večerní Výčep — Tmavá minimalistická)
 
-Výrazný moderní koncept v kontrastní černé, světlé a oranžovo-zlaté paletě s dynamickým tickerem, interaktivní vyhledávací menu tabulí (pivo s Hvězdou sládků, pizzy, burgery, řízky, fokáče), prezentací zrekonstruovaného zázemí (kulečník, šipky, fotbálek) a naklikávacím konfigurátorem pro catering a soukromé akce.
+Tmavší, moderní večerní interpretace znojemské pivnice v barvách **Pilsner Urquell** (půlnoční lahvová zelená, skleněné panely, čistá bílá typografie `Manrope`, červené akcenty a zlaté pivní odlesky) s kompletním reálným jídelním i nápojovým lístkem POKR.
 
 - **Web / Projekt:** `pivnicepizzapokr.cz`
 - **Nasazení:** Statický web připravený k okamžitému nasazení na Vercel.
