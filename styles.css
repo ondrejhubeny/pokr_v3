@@ -40,15 +40,15 @@ a { color: inherit; text-decoration: none; }
 
 /* Header */
 .topbar {
-  position: fixed;
-  inset: 0 0 auto 0;
+  position: sticky;
+  top: 0;
   z-index: 50;
-  background: rgba(8, 18, 14, 0.72);
+  background: rgba(8, 18, 14, 0.86);
   backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   transition: background 0.25s ease;
 }
-.topbar.scrolled { background: rgba(8, 18, 14, 0.94); }
+.topbar.scrolled { background: rgba(8, 18, 14, 0.96); }
 .topbar-inner {
   display: flex;
   align-items: center;
@@ -142,15 +142,23 @@ a { color: inherit; text-decoration: none; }
 .drawer[hidden] { display: none; }
 .drawer-socials { display: flex; gap: 0.55rem; }
 
-/* Full-bleed večerní Hero (vyvážená výška na 1 obrazovku) */
-.hero {
-  position: relative;
-  min-height: clamp(600px, 88svh, 780px);
-  display: flex;
-  align-items: center;
-  padding: 108px 0 48px;
-  overflow: hidden;
+/* Full-height večerní Hero zarovnané na šířku obsahu */
+.hero-section {
+  padding: 20px 0 28px;
   background: var(--bg);
+}
+.hero-stage {
+  position: relative;
+  width: min(1280px, calc(100% - 2.5rem));
+  margin-inline: auto;
+  min-height: calc(100svh - 124px);
+  border-radius: 26px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  border: 1px solid rgba(230, 176, 76, 0.18);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
 }
 .hero-bg { position: absolute; inset: 0; z-index: 0; }
 .hero-slide {
@@ -168,33 +176,42 @@ a { color: inherit; text-decoration: none; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 80% 35%, rgba(24, 78, 56, 0.26) 0%, transparent 55%),
-    linear-gradient(100deg, rgba(8, 18, 14, 0.94) 0%, rgba(8, 18, 14, 0.72) 55%, rgba(8, 18, 14, 0.46) 100%),
-    linear-gradient(180deg, rgba(8, 18, 14, 0.45) 0%, rgba(8, 18, 14, 0.15) 45%, var(--bg) 100%);
+    radial-gradient(circle at 80% 35%, rgba(24, 78, 56, 0.28) 0%, transparent 55%),
+    linear-gradient(100deg, rgba(8, 18, 14, 0.94) 0%, rgba(8, 18, 14, 0.72) 55%, rgba(8, 18, 14, 0.44) 100%),
+    linear-gradient(180deg, rgba(8, 18, 14, 0.28) 0%, rgba(8, 18, 14, 0.14) 50%, rgba(8, 18, 14, 0.84) 100%);
 }
-.hero-inner { position: relative; z-index: 2; width: 100%; }
-.hero-content { max-width: 700px; margin-bottom: 2.25rem; }
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: clamp(2.75rem, 6vh, 4.5rem) clamp(1.5rem, 4.5vw, 4rem) clamp(1.5rem, 3vh, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+.hero-content { margin-block: auto; max-width: 700px; }
 .hero-accent-line {
   width: 56px;
   height: 3px;
   border-radius: 99px;
   background: linear-gradient(90deg, var(--crimson), var(--gold));
-  margin-bottom: 1.1rem;
+  margin-bottom: 1.15rem;
 }
-.hero h1 {
-  font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+.hero-content h1 {
+  font-size: clamp(2.75rem, 5.4vw, 4.7rem);
   font-weight: 800;
-  line-height: 1.03;
+  line-height: 1.02;
   letter-spacing: -0.035em;
-  margin: 0 0 1.05rem;
+  margin: 0 0 1.1rem;
   color: #ffffff;
 }
-.hero h1 span { color: var(--gold); }
+.hero-content h1 span { color: var(--gold); }
 .hero-lead {
-  font-size: 1.02rem;
+  font-size: 1.04rem;
   color: #cddbd3;
   max-width: 56ch;
-  margin: 0 0 1.6rem;
+  margin: 0 0 1.75rem;
 }
 .hero-lead strong { color: #ffffff; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
@@ -203,11 +220,11 @@ a { color: inherit; text-decoration: none; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
-  padding: 1.15rem 1.6rem;
-  border-radius: var(--radius);
-  background: rgba(13, 28, 22, 0.68);
+  padding: 1.15rem 1.65rem;
+  border-radius: 18px;
+  background: rgba(13, 28, 22, 0.72);
   backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 .stat-col strong {
   display: block;
@@ -735,5 +752,7 @@ h2 {
   .spotlight-grid { grid-template-columns: 1fr; }
   .spot-hero { grid-column: span 1; }
   .choice-grid, .form-row { grid-template-columns: 1fr; }
+  .hero-section { padding: 12px 0 20px; }
+  .hero-stage { width: calc(100% - 1.5rem); min-height: calc(100svh - 108px); border-radius: 20px; }
   .mobile-bar { display: grid; }
 }
